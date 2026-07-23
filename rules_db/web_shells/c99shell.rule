@@ -1,0 +1,7 @@
+[METADATA]
+NAME: WebShell.PHP.C99
+NOTE: Obfuscated PHP backdoor web shell allowing remote command execution.
+
+[RULES]
+REGEX: "eval\(base64_decode\(" AND REGEX: "c99shell"
+REGEX: "c99shell" OR ( REGEX: "gzinflate\(base64_decode\(" AND NOT REGEX: "wordpress_core" )

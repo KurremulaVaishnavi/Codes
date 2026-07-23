@@ -1,0 +1,7 @@
+[METADATA]
+NAME: Ransomware.WannaCry.A
+NOTE: Crypto-ransomware that encrypts user files and demands Bitcoin ransom.
+
+[RULES]
+HEX: "4D 5A 90 00" AND ( REGEX: "WanaCrypt0r" OR REGEX: "tasksche\.exe" )
+REGEX: "vssadmin\.exe delete shadows" AND REGEX: "WanaCrypt0r"

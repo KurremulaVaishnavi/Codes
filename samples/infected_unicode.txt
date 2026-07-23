@@ -1,0 +1,5 @@
+﻿Unicode Report File (UTF-8 BOM)
+System Logs:
+powershell.exe -ExecutionPolicy Bypass
+Downloading remote file from http://malicious-server.com/loader.php
+Execution finished.

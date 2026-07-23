@@ -1,0 +1,5 @@
+Project ProDiscover Scanner Documentation
+===========================================
+This is a standard clean plain text document containing system administration tips
+and programming documentation.
+No malware signatures or malicious search terms exist in this file.

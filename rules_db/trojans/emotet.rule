@@ -1,0 +1,7 @@
+[METADATA]
+NAME: Trojan.Emotet.Gen
+NOTE: Banking trojan and malware loader spreading via malicious email attachments.
+
+[RULES]
+REGEX: "powershell\.exe -ExecutionPolicy Bypass" AND REGEX: "http://.*\.php"
+HEX: "50 4B 03 04" AND ( REGEX: "autoopen\(\)" OR REGEX: "cmd\.exe /c" )
